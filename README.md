@@ -1,0 +1,3 @@
+## Transformer from Scratch
+
+A small, trainable, character-level decoder-only Transformer written by hand in plain NumPy. Its embedding, sinusoidal position encoding, causal multi-head self-attention, feed-forward blocks, layer normalization, backpropagation (every gradient is derived and coded manually), Adam optimizer, next-character training loop, and text generation are all implemented in this project. There is no deep learning framework and no pretrained model; NumPy only supplies array math.
